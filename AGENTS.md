@@ -4,7 +4,7 @@ Repo map and contracts for agents working in this repository.
 
 ## What this is
 
-17 writing-style skills as `SKILL.md` files: 10 **frameworks** (measurable
+21 writing-style skills as `SKILL.md` files: 14 **frameworks** (measurable
 standards with hard checks) and 7 **voices** (character registers with
 mechanical rules). Pure text — this repo contains skills and their packaging,
 nothing else.

@@ -4,7 +4,7 @@
 
 # writing-skills
 
-**17 writing-style skills for AI agents: 10 measurable frameworks, 7 character voices.**
+**21 writing-style skills for AI agents: 14 measurable frameworks, 7 character voices.**
 Plain `SKILL.md` files. Works in any agent that reads skills
 (Claude Code, opencode, Codex, Cursor, Kiro, Gemini).
 
@@ -61,6 +61,8 @@ The last check runs `de-ai`, which strips the patterns that make text read as AI
 | "Draft the outage announcement" | `corporate-communication` | News in line one, reader impact named, zero euphemism |
 | "Make this maintenance manual usable by non-native speakers" | `asd-ste100` | Simplified Technical English: one instruction per sentence, no idioms |
 | "Press release for the funding round, AP style" | `journalism-ap` | AP Stylebook attribution and number rules, no editorializing |
+| "Write up yesterday's outage" | `blameless-postmortem` | SRE postmortem fields, a UTC timeline, action items with owners, and no blame |
+| "Make this a skimmable Slack update" | `brevity-briefing` | A short headline, one-sentence lede, and a bold "Why it matters:" |
 | "Explain recursion like Bob Ross" | `bob-ross` | A happy little explanation — calm, encouraging, and technically correct |
 | "Rejection email, but make it Paddington" | `paddington` | Firm news delivered with unfailing politeness |
 
@@ -78,6 +80,10 @@ The last check runs `de-ai`, which strips the patterns that make text read as AI
 | `asd-ste100` | Simplified Technical English. One instruction per sentence, no idioms. |
 | `google-dev-docs` | Google style. Active voice, present tense, verb-first headings. |
 | `journalism-ap` | AP Stylebook. Attribution, number rules, zero editorializing. |
+| `microsoft-style` | Microsoft Writing Style Guide. Sentence case, contractions, Oxford comma, "select" not "click", bold UI labels. For UI text and product copy. |
+| `blameless-postmortem` | Google SRE postmortems. Summary, Impact, Root Causes, Trigger, Timeline, Action Items with owner and type. No blame language. |
+| `prfaq-amazon` | Amazon Working Backwards. One-page press release from the customer's view, then external and internal FAQ. |
+| `brevity-briefing` | The format from Axios's *Smart Brevity*. Headline ≤10 words, one-sentence lede, "Why it matters:", bold labels. For skimmable updates. |
 | `de-ai` | Wikipedia's Signs of AI writing. Zero puffery, "is" over "serves as", no negative parallelisms, no chatbot residue. Runs last after every other skill. |
 | `scott-adams` | Simplicity-is-persuasion. Curiosity-hook openers, ≤15-word sentences, prune "very/really". |
 

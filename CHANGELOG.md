@@ -8,8 +8,12 @@
   attributions, AI vocabulary, chatbot residue, and formula endings.
 - Every other skill's `Verify` checklist now ends with a step to run `de-ai`
   on the draft before delivery.
-- Updated skill count to 17 (10 frameworks + 7 voices) across manifests,
+- Updated skill count to 21 (14 frameworks + 7 voices) across manifests,
   `README.md`, `AGENTS.md`, and `llms.txt` (which still said 14).
+- Added `microsoft-style` (Microsoft Writing Style Guide), `blameless-postmortem`
+  (Google SRE Book ch. 15 and Workbook ch. 10), `prfaq-amazon` (Amazon Working
+  Backwards PR/FAQ), and `brevity-briefing` (the format from Axios's *Smart
+  Brevity*; not an Axios product).
 - README: PyPI downloads badge, Claude Marketplace badge, and a Claude Code
   install block.
 

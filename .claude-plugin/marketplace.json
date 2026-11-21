@@ -5,14 +5,14 @@
     "url": "https://github.com/surendranb"
   },
   "metadata": {
-    "description": "17 production writing-style skills for AI agents: 10 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Orwell's rules, de-AI) and 7 character voices, as portable SKILL.md files.",
+    "description": "21 production writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7 character voices, as portable SKILL.md files.",
     "version": "0.7.0"
   },
   "plugins": [
     {
       "name": "writing-skills",
       "source": "./",
-      "description": "17 production writing-style skills for AI agents: 10 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Orwell's rules, de-AI) and 7 character voices, as portable SKILL.md files.",
+      "description": "21 production writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7 character voices, as portable SKILL.md files.",
       "strict": false
     }
   ]

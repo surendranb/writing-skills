@@ -1,5 +1,5 @@
 {
   "name": "writing-skills",
   "version": "0.6.0",
-  "description": "17 writing-style skills for AI agents: 10 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Orwell's rules, de-AI) and 7 character voices, as portable SKILL.md files."
+  "description": "21 writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7 character voices, as portable SKILL.md files."
 }
