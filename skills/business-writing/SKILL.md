@@ -31,6 +31,7 @@ Workflow: `one sentence: the verdict or the ask` → `2–4 supporting facts wit
 - No banned buzzwords (grep the draft)
 - One explicit ask, stated as a verb + deadline
 - No sentence over 25 words
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

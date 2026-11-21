@@ -28,6 +28,7 @@ Workflow: `find the truth worth saying` → `strip it to its essence` → `inver
 - Roughly one sentence in three is inverted — never all
 - No word over three syllables, no abstract nouns
 - Ends on a standalone compressed aphorism
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

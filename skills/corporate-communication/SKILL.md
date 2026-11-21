@@ -30,6 +30,7 @@ Workflow: `the announcement in one plain sentence` → `the reason, honestly (or
 - No euphemisms for difficult realities
 - Exactly one next step or expected action
 - Read the draft from the affected reader's chair: does it answer their first question?
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

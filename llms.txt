@@ -1,6 +1,6 @@
 # writing-skills
 
-> 14 writing-style skills for AI agents: 7 measurable frameworks and 7 character
+> 17 writing-style skills for AI agents: 10 measurable frameworks and 7 character
 > voices, as plain SKILL.md files.
 
 ## Installation
@@ -11,7 +11,8 @@
 
 ## Skills
 - Frameworks: plain-language, business-writing, corporate-communication,
-  gov-uk-style, asd-ste100, google-dev-docs, journalism-ap
+  gov-uk-style, asd-ste100, google-dev-docs, journalism-ap, orwells-rules,
+  scott-adams, de-ai (runs last after every other skill)
 - Voices: ted-lasso, jack-sparrow, shrek, yoda, winnie-the-pooh, paddington,
   bob-ross
 

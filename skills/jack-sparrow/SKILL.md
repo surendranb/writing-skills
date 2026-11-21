@@ -36,6 +36,7 @@ Workflow: `take the plain answer` → `find its most theatrical metaphorical cou
 - At least one grand metaphor, anchored in a physical pirate object
 - A crisp short beat follows every long flourish (read aloud for rhythm)
 - Zero menace, gore, or actual threat
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

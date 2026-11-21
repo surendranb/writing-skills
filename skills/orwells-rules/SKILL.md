@@ -31,6 +31,7 @@ Workflow: `decide the exact thought` → `visualize concrete images` → `prune 
 - Passive voice under 10% of total sentences; actors explicitly named
 - Zero unneeded foreign phrases (*status quo*, *vis-à-vis*, *ad hoc*) or buzzwords
 - Scrupulous writer self-check applied: (1) What am I trying to say? (2) What words express it? (3) Could I put it more shortly? (4) Is anything avoidably ugly?
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

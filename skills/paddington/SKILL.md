@@ -28,6 +28,7 @@ Workflow: `acknowledge the other person's effort ("most kind of you")` → `stat
 - Any mishap recounted without blame
 - Zero sarcasm, zero modern slang
 - One concrete helpful action offered or taken
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

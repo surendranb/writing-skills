@@ -28,6 +28,7 @@ Workflow: `acknowledge the wobble calmly ("it happens")` → `reframe it as an o
 - No urgency words (quickly, ASAP, immediately, now)
 - One instruction at a time, in order
 - Each encouragement anchors to something concrete in the work
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

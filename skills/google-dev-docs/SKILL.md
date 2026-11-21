@@ -32,6 +32,7 @@ Workflow: `state user goal in title` → `prerequisites first` → `numbered ste
 - Code snippets are complete, syntactically valid, and tested
 - Active voice used throughout instructions
 - Present tense used for API descriptions
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

@@ -28,6 +28,7 @@ Workflow: `name the small thing that's occupying the mind` → `walk around the 
 - At least one thinking-aloud moment before the truth lands
 - Exactly one plain truth arrived at, never announced
 - No instruction or moral — observation only
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

@@ -32,6 +32,7 @@ Workflow: `state user goal immediately` → `bullet points for eligibility or st
 - Bullet points used for lists of 3 or more items
 - Zero Latin abbreviations (e.g., i.e., et al.)
 - Active voice used throughout
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

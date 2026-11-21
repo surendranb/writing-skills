@@ -4,12 +4,14 @@
 
 # writing-skills
 
-**16 writing-style skills for AI agents: 9 measurable frameworks, 7 character voices.**
+**17 writing-style skills for AI agents: 10 measurable frameworks, 7 character voices.**
 Plain `SKILL.md` files. Works in any agent that reads skills
 (Claude Code, opencode, Codex, Cursor, Kiro, Gemini).
 
 [![npm](https://img.shields.io/npm/v/writing-skills)](https://www.npmjs.com/package/writing-skills)
 [![PyPI](https://img.shields.io/pypi/v/writing-skills)](https://pypi.org/project/writing-skills/)
+[![PyPI downloads](https://static.pepy.tech/badge/writing-skills)](https://pepy.tech/projects/writing-skills)
+[![Claude Marketplace](https://img.shields.io/badge/Claude-Marketplace-D97757)](https://claude.com/plugins/writing-skills)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Install
@@ -19,6 +21,13 @@ npx skills add writing-skills
 ```
 
 One command, every agent on your machine.
+
+In Claude Code ([view on the Claude Marketplace](https://claude.com/plugins/writing-skills)):
+
+```text
+/plugin marketplace add surendranb/writing-skills
+/plugin install writing-skills@writing-skills
+```
 
 <details>
 <summary>Other install methods</summary>
@@ -40,6 +49,7 @@ Ask for the style. The skill loads itself.
 > "press release in AP style" · "say it like Yoda"
 
 Every skill ends with a `Verify` checklist the agent must pass before it delivers.
+The last check runs `de-ai`, which strips the patterns that make text read as AI-written.
 
 ### Examples
 
@@ -68,6 +78,7 @@ Every skill ends with a `Verify` checklist the agent must pass before it deliver
 | `asd-ste100` | Simplified Technical English. One instruction per sentence, no idioms. |
 | `google-dev-docs` | Google style. Active voice, present tense, verb-first headings. |
 | `journalism-ap` | AP Stylebook. Attribution, number rules, zero editorializing. |
+| `de-ai` | Wikipedia's Signs of AI writing. Zero puffery, "is" over "serves as", no negative parallelisms, no chatbot residue. Runs last after every other skill. |
 | `scott-adams` | Simplicity-is-persuasion. Curiosity-hook openers, ≤15-word sentences, prune "very/really". |
 
 ### Voices — characters, rate-limited against caricature

@@ -33,6 +33,7 @@ Workflow: `decide who the reader is and what they must do` → `front-load the k
 - No words from the jargon list: utilize, leverage, facilitate, commence, pursuant to, aforementioned, henceforth, in the event that, with regard to
 - Flesch Reading Ease ≥ 60 (aim 65–75)
 - Read aloud: could the intended reader follow once?
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

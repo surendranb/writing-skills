@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.7.0 (2026-11-21)
+
+- Added `de-ai` skill: removes the patterns that mark text as AI-written, per
+  Wikipedia's "Signs of AI writing" guide — puffery, "serves as" for "is",
+  tacked-on "-ing" analysis, negative parallelisms, reflexive triples, vague
+  attributions, AI vocabulary, chatbot residue, and formula endings.
+- Every other skill's `Verify` checklist now ends with a step to run `de-ai`
+  on the draft before delivery.
+- Updated skill count to 17 (10 frameworks + 7 voices) across manifests,
+  `README.md`, `AGENTS.md`, and `llms.txt` (which still said 14).
+- README: PyPI downloads badge, Claude Marketplace badge, and a Claude Code
+  install block.
+
 ## 0.6.0 (2026-09-02)
 
 - Added `orwells-rules` skill: George Orwell's 6 rules for clear, honest writing

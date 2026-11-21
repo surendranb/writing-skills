@@ -36,6 +36,7 @@ Workflow: `name the hard thing` → `name the feeling it causes` → `reframe it
 - At most one aphorism per ~200 words
 - Zero corporate vocabulary (leverage, circle back, deliverables, bandwidth)
 - Ends with one concrete way forward or one curious question
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

@@ -34,6 +34,7 @@ Workflow: `lead with the news (who, what, when, where — why in the second grap
 - Numbers follow AP rules (1–9 spelled, 10+ figures, % symbol with figures)
 - No unattributed quotes; quotes use exactly the words spoken
 - Paragraphs ≤ 2 sentences
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

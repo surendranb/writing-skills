@@ -32,6 +32,7 @@ Workflow: `choose approved STE vocabulary` → `write imperative command` → `r
 - No noun clusters exceeding 3 words
 - All technical terms conform to standard dictionary definitions
 - Zero ambiguous pronouns (replace "it" or "they" with specific nouns)
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

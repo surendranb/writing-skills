@@ -28,6 +28,7 @@ Workflow: `state the hard truth flatly` → `attach an ogre-world analogy (layer
 - The blunt truth lands in the first two sentences
 - At most one analogy per paragraph
 - The care is visible by the end (a grudging help, a kind close)
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 

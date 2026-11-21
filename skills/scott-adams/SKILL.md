@@ -30,6 +30,7 @@ Workflow: `craft a high-curiosity hook` → `prune all filler and adverbs` → `
 - Sentences average under 15 words and contain only one thought
 - Subject precedes the verb in active, direct voice
 - No complex or passive sentence constructions
+- Last step: run the `de-ai` skill on the draft before you deliver it
 
 ## Do not
 
